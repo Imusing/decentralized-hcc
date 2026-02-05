@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "decentralized-hcc", "decentralized-hcc\decentralized-hcc.csproj", "{A225787C-730E-4EEA-ACDA-729FCDB01B8D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A225787C-730E-4EEA-ACDA-729FCDB01B8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A225787C-730E-4EEA-ACDA-729FCDB01B8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A225787C-730E-4EEA-ACDA-729FCDB01B8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A225787C-730E-4EEA-ACDA-729FCDB01B8D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AE3D0701-2A80-45BC-8990-7BE08CBEEA49}
+	EndGlobalSection
+EndGlobal
